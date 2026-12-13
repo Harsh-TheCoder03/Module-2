@@ -29,7 +29,7 @@ else:
     print("The number is not a palindrome.")
 ```
 ## Output
-<img width="436" height="292" alt="image" src="https://github.com/user-attachments/assets/9e4708fb-cb30-43a9-acbf-cc36198e04d3" /><img width="427" height="287" alt="image" src="https://github.com/user-attachments/assets/29e488e8-10a5-4db1-bb2c-57e04a94d909" />
+<img width="436" height="292" alt="image" src="https://github.com/user-attachments/assets/9e4708fb-cb30-43a9-acbf-cc36198e04d3" /> <img width="427" height="287" alt="image" src="https://github.com/user-attachments/assets/29e488e8-10a5-4db1-bb2c-57e04a94d909" />
 
 
 ## Result
